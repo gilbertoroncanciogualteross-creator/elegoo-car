@@ -23,7 +23,7 @@ void setup() {
   analogWrite(PWMA, 127);
   analogWrite(PWMB, 127);
 
-  delay(2500);
+  delay(1000);
 
   analogWrite(PWMA, 0);
   analogWrite(PWMB, 0);

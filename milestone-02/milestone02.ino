@@ -14,6 +14,36 @@ void forward() {
 
 }
 
+void backward() {
+
+  digitalWrite(AIN, LOW);
+  digitalWrite(BIN, LOW);
+
+  analogWrite(PWMA, 127);
+  analogWrite(PWMB, 127);
+
+}
+
+void turnLeft() {
+
+  digitalWrite(AIN, HIGH);
+  digitalWrite(BIN, LOW);
+
+  analogWrite(PWMA, 127);
+  analogWrite(PWMB, 127);
+
+}
+
+void turnRight() {
+
+  digitalWrite(AIN, LOW);
+  digitalWrite(BIN, HIGH);
+
+  analogWrite(PWMA, 127);
+  analogWrite(PWMB, 127);
+
+}
+
 void stop() {
 
   analogWrite(PWMA, 0);
@@ -32,7 +62,11 @@ void setup() {
   digitalWrite(STBY, HIGH);
 
   forward();
-  delay(2000);
+  delay(1000);
+  turnRight();
+  delay(3000);
+  forward();
+  delay(1000);
   stop();
 }
 
